@@ -1,6 +1,6 @@
 # FORESIGHT — Internship Submission Checklist
 
-**Prepared by: Vivek**
+**Prepared by: Priti yedake
 
 ## Core project
 - [x] Reproducible data pipeline
