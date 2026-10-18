@@ -2,7 +2,7 @@
 
 ## Zidio Data Science Internship
 
-**Prepared by: Vivek**
+**Prepared by: priti yedake**
 
 This implementation adapts the provided Kaggle **Retail Store Inventory Forecasting** dataset to the FORESIGHT engagement brief.
 
